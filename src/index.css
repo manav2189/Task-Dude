@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-base: #0A0A0A;
+    --bg-panel: #0F0F0F;
+    --bg-card: rgba(20, 20, 20, 0.6);
+    --border-subtle: rgba(255, 255, 255, 0.05);
+    --text-main: #e5e7eb;
+    --text-muted: #6b7280;
+    --glass-intensity: 8px;
+    --accent: #3b82f6;
+  }
+
+  .theme-student {
+    --bg-base: #0f172a; /* Slate 900 */
+    --bg-panel: #1e293b; /* Slate 800 */
+    --bg-card: rgba(30, 41, 59, 0.4);
+    --border-subtle: rgba(148, 163, 184, 0.1);
+    --text-main: #f8fafc;
+    --text-muted: #94a3b8;
+    --glass-intensity: 4px;
+    --accent: #38bdf8;
+  }
+
+  .theme-professional {
+    --bg-base: #fafafa;
+    --bg-panel: #f4f4f5;
+    --bg-card: rgba(255, 255, 255, 0.7);
+    --border-subtle: rgba(0, 0, 0, 0.08);
+    --text-main: #171717;
+    --text-muted: #737373;
+    --glass-intensity: 16px;
+    --accent: #2563eb;
+  }
+
+  .theme-entrepreneur {
+    --bg-base: #050505;
+    --bg-panel: #111111;
+    --bg-card: rgba(20, 20, 20, 0.8);
+    --border-subtle: rgba(234, 179, 8, 0.15);
+    --text-main: #fafafa;
+    --text-muted: #a1a1aa;
+    --glass-intensity: 12px;
+    --accent: #eab308;
+  }
+}
+
+@keyframes confetti-fall {
+  0% {
+    transform: translateY(-5vh) rotate(0deg) translateX(0px);
+    opacity: 1;
+  }
+  25% {
+    transform: translateY(25vh) rotate(90deg) translateX(15px);
+  }
+  50% {
+    transform: translateY(50vh) rotate(180deg) translateX(-15px);
+    opacity: 0.9;
+  }
+  75% {
+    transform: translateY(75vh) rotate(270deg) translateX(10px);
+  }
+  100% {
+    transform: translateY(105vh) rotate(360deg) translateX(-10px);
+    opacity: 0;
+  }
+}
+
+.animate-confetti {
+  animation: confetti-fall linear forwards;
+}

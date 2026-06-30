@@ -1,0 +1,8 @@
+{
+  "name": "UID Taskmaster",
+  "description": "Task management app with UID/password login, streaks, AI prioritization, friends competition, and distinct AI assistant personas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
